@@ -38,3 +38,10 @@ EL-40 has room to develop into a broader language for photonic engineering, hybr
 EL-40’s evolution is a progression from measuring the energy of light to describing, testing and managing the behavior of photonic computing systems. Its original purpose was to interpret the relationship between photon energy, optical radiation and measurable thermal output. Its expanded purpose is to organize optical measurements, evaluate signal stability, examine coherence and decoherence, support state-oriented programming experiments and provide a diagnostic bridge between photonic hardware and conventional computers. Within PBUA, the two concepts have complementary responsibilities: PBUA defines the proposed architecture for combining binary-compatible computing with additional photonic information channels, while EL-40 defines the proposed language through which those photonic processes can be measured, interpreted, tested and controlled. Its long-term value is not simply that it can describe light, but that it could help make increasingly complex photonic systems observable, verifiable and manageable throughout their development and operation.
 
 **In essence: PBUA defines how information can be represented and processed through a hybrid post-binary architecture. EL-40 defines how the photonic behavior supporting that architecture can be measured, interpreted, tested and managed.**
+Concept and Development Credit
+
+This is a conceptual work developed and presented by Eric Lindau. The underlying EL-40 concept and its proposed direction are attributed to Eric Lindau.
+
+Acknowledgment: ChatGPT by OpenAI assisted with concept development, technical discussion, research organization, and written presentation. This acknowledgment recognizes AI assistance; it does not designate ChatGPT as the human creator, owner, or legal inventor of the concept.
+
+Development Status: Concept only — not a claim of completed, tested, or commercially available technology
